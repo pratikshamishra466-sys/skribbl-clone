@@ -26,7 +26,7 @@ import {
 import DrawingCanvas from "./DrawingCanvas";
 import "./App.css";
 
-const socket = io("http://localhost:5000", {
+const socket = io("https://skribbl-clone-backend-h9rf.onrender.com", {
   autoConnect: true,
   reconnection: true
 });
